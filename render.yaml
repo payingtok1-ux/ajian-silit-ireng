@@ -1,0 +1,9 @@
+# Deploy satu klik di Render: New > Blueprint > pilih repo ini.
+services:
+  - type: web
+    name: ajian-silit-ireng
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
